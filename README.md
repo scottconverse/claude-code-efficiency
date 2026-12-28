@@ -1,6 +1,6 @@
 # claude-code-efficiency
 
-A [Claude Code](https://claude.com/claude-code) skill that teaches the model to handle long, expensive sessions without installing shell-alias rewriters, analytics, or hidden hooks.
+A [Claude Code](https://claude.com/claude-code) skill that teaches the model to handle long, expensive sessions without installing shell-alias rewriters, analytics, or hidden hooks. [A Fork Commons project](https://forkcommons.org/workshop.html#current-tools).
 
 ## What this is
 
